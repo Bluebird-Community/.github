@@ -25,8 +25,8 @@ This project has a few important principles which guide development:
 ## Getting Started
 
 * RPM and Debian packages:
-  * [Core, Minion, Sentinel](https://cloudsmith.io/~bluebird/repos/stable/packages/)
-  * [JRRD2, IPLIKE, Elasticsearch Drift Plugin, etc.](https://cloudsmith.io/~bluebird/repos/common/packages/)
+  * [Core, Minion, Sentinel](https://github.com/Bluebird-Community/opennms/releases)
+  * [JRRD2](https://github.com/Bluebird-Community/jrrd2/releases), [IPLIKE](https://github.com/Bluebird-Community/iplike/releases), [JICMP](https://github.com/Bluebird-Community/jicmp/releases), [JICMP6](https://github.com/Bluebird-Community/jicmp6/releases), [Elasticsearch Drift Plugin](https://github.com/Bluebird-Community/elasticsearch-drift-plugin/releases)
   * [Container images](https://quay.io/organization/bluebird)
 * Supported versions
   * OpenJDK 17
